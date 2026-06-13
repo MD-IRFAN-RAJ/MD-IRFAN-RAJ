@@ -96,7 +96,7 @@ https://swastha-sampark-frontend.onrender.com
 
 ---
 
-## PanSC — Scalable Task & Workflow Management Platform
+## PanJira — Scalable Task & Workflow Management Platform
 
 **Tech Stack:** React, Node.js, PostgreSQL, Prisma, Docker, JWT
 
@@ -112,6 +112,8 @@ A scalable productivity and workflow management platform with authentication, ta
 ### Role
 Backend Engineering, API Design, Database Architecture
 
+### Live Demo
+https://psi-seven-self.vercel.app
 ---
 
 ## AI README Generator
